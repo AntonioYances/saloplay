@@ -1,0 +1,25 @@
+package org.example.model;
+
+public class Sport {
+
+    private Integer id;
+    private String name;
+
+    public Sport() {}
+
+    public Sport(Integer id, String name) {
+        this.id = id;
+        this.name = name;
+    }
+
+    public Sport(String name) {
+        this.name = name;
+    }
+
+    public Integer getId() { return id; }
+    public void setId(Integer id) { this.id = id; }
+
+    public String getName() { return name; }
+    public void setName(String name) { this.name = name; }
+
+}
